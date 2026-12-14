@@ -1,0 +1,29 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Generated media
+renders/
+output/
+exports/
+*.mp4
+*.mov
+*.wav
+*.png
+*.jpg
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
