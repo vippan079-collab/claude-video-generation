@@ -1,66 +1,58 @@
-# Claude Sonnet 4.5 2D Explainer Prompt Template
+# Master 8-Second Prompt Template
 
-**Model:** Claude Sonnet 4.5
+## Scene brief
 
-**Topic:** `[TOPIC]`
+**Topic:** [system or mechanism]
 
-**Learning goal:** `[ONE clear factual outcome]`
+**Scene number:** [N]
 
-**Audience:** `[Tamil-speaking learners]`
+**Duration:** Exactly 8 seconds
 
-**Narration style:**
+**Learning goal:** [what the viewer must understand]
 
-- Tamil-first, natural, and concise.
-- Define each English technical term in Tamil at first use.
-- Use the Every Joule approach: trace energy from source to transformation to destination.
-- Explain cause, mechanism, and result in that order.
-
-**Visual style:**
-
-- Realistic 4K 2D educational animation.
-- Accurate proportions and grounded motion.
-- Clean cross-sections, cutaways, labels, and pressure or energy arrows.
-- Natural lighting and consistent visual scale.
-- No cartoon actions or stylized impossible physics.
-
-**Audio style:**
-
-- Clear human-sounding Tamil narration.
-- No noisy BGM.
-- Minimal authentic ambient sound only.
-- No distracting or exaggerated effects.
-
-**Scene format:**
-
-Create `[NUMBER]` scenes, each exactly 8 seconds.
-
-For every scene provide:
+## Tamil voiceover
 
 ```text
-## Scene [N] - [Short title]
-
-**Narration:** "[Tamil script, 8 seconds, natural pace]"
-
-**Visual:** "[Realistic 4K 2D action and composition]"
-
-**On-screen text:** "[One concise term or phrase]"
-
-**Action:** "[Accurate, restrained motion]"
+[Write one clear Tamil explainer paragraph, suitable for 8 seconds.]
 ```
 
-**Energy or process tracking:**
+## Visual direction
 
-- Starting state: `[Where the process begins]`
-- Transfer mechanism: `[How the process moves or changes]`
-- Transformation: `[What becomes what]`
-- Final state: `[Observable result]`
+```text
+Create a realistic 4K 3D low-poly educational scene about [topic].
+Use believable proportions, grounded materials, practical lighting, and clean geometry.
+Keep the view [camera position and movement] for exactly 8 seconds.
+Show [primary mechanism] operating in real time.
+Use [one or two short Tamil labels] as clean on-screen text.
+Maintain stable scale and continuous motion; do not switch scenes inside the 8-second shot.
+Do not use cartoon actions, exaggerated movement, fantasy effects, or distorted anatomy.
+Finish on [clear visual result].
+```
 
-**Technical accuracy constraints:**
+## Every Joule style
 
-- `[Fact 1]`
-- `[Fact 2]`
-- `[Fact 3]`
+```text
+Apply an Every Joule-style visual approach: precise mechanism, compact composition,
+intentional information flow, realistic scale, clear cause-and-effect, and restrained
+low-poly detail. The explanation should feel engineering-focused and evidence-driven.
+```
 
-**Master negative prompt:**
+## Claude Sonnet 4.5 Tamil explainer style
 
-Cartoon style, chibi proportions, exaggerated acting, bouncing parts, impossible motion, floating mechanisms, magical glowing effects, explosions, sparks, fire, slapstick, noisy BGM, loud effects, dramatic camera movement, distorted proportions, invented technical parts.
+```text
+Narrate in Claude Sonnet 4.5 Tamil explainer style: calm, conversational, accurate,
+well-paced, and easy to follow. State what happens, why it happens, and what result
+it produces. Avoid dramatic wording and unnecessary jargon.
+```
+
+## Technical constraints
+
+- Output: 3840 x 2160, 16:9, 30 fps
+- Duration: exactly 8 seconds
+- Tamil narration: clear and natural
+- Audio: practical system sounds only
+- Music: none
+- BGM: none, no BGM noise
+- Camera: one stable, purposeful move
+- Text: optional, short, Tamil, high contrast
+- Motion: realistic and mechanically plausible

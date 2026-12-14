@@ -1,29 +1,29 @@
-# Operating system files
-.DS_Store
-Thumbs.db
-
-# Editor and IDE files
-.vscode/
-.idea/
-*.swp
-
-# Environment and secrets
-.env
-.env.*
-*.key
-*.pem
-
-# Generated media
-renders/
-output/
-exports/
+# Generated video and audio
 *.mp4
 *.mov
+*.mkv
+*.avi
 *.wav
+*.mp3
+*.aac
+*.flac
+
+# Render exports
+/renders/
+/exports/
+/audio/
+/subtitles/
+*.exr
 *.png
 *.jpg
+*.tiff
 
-# Logs and temporary files
-*.log
-*.tmp
-temp/
+# Editor and local tooling
+.DS_Store
+Thumbs.db
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+.venv/
+node_modules/

@@ -1,50 +1,57 @@
 # Video Production Workflow
 
-## 1. Define the lesson
+## 1. Topic and learning goal
 
-Write the topic, target audience, learning goal, and the exact technical facts that must remain accurate.
+Define the exact system or process, the audience, and the one concept each scene must teach.
 
-## 2. Build the visual sequence
+## 2. Tamil script
 
-- Use 8-second scenes.
-- Show one process step per scene.
-- Use realistic 2D vehicle and mechanism diagrams.
-- Keep camera motion smooth and restrained.
-- Prefer cutaways, cross-sections, and labeled pressure flows.
-- Avoid cartoon actions, visual comedy, or fantasy transformations.
+Write a short Claude Sonnet 4.5-style Tamil explanation:
 
-## 3. Write the narration
+- Simple spoken Tamil
+- One idea per sentence
+- Explain cause, mechanism, and result
+- Use the term "காற்று" instead of unexplained English words
+- Keep each scene to approximately 8 seconds of narration
 
-Use a Tamil-first teaching voice:
+## 3. Scene breakdown
 
-1. Start with the real-life situation.
-2. State the cause.
-3. Explain the mechanism.
-4. Finish with the energy or safety result.
+Break the explanation into 8-second scenes. Each scene should contain:
 
-Define a technical English term in Tamil at first use. Keep sentences short enough for natural 8-second delivery.
+- One clear mechanism
+- One primary camera move
+- One subject action
+- One or two short Tamil labels
 
-## 4. Apply the Every Joule approach
+## 4. Prompt generation
 
-Track energy explicitly:
+Use `prompts/template.md` for each scene. Preserve:
 
-- Identify the vehicle's useful motion.
-- Show where braking work is generated.
-- Explain where that energy becomes heat.
-- Avoid claims that suggest energy disappears.
+- Realistic 4K 3D low-poly visual style
+- Physically plausible materials and motion
+- Stable low-poly geometry
+- Natural lighting and believable scale
+- No cartoon actions
+- No BGM noise
+- No exaggerated reactions or fantasy effects
 
-## 5. Generate production assets
+## 5. Render settings
 
-Use 4K aspect ratio output appropriate to the destination. Produce narration, on-screen labels, diagrams, and scene timing separately so edits remain controlled.
+- Resolution: 3840 x 2160
+- Aspect ratio: 16:9
+- Frame rate: 30 fps
+- Scene duration: 8 seconds
+- Color: cinematic neutral, no oversaturation
+- Text: short and high contrast
 
-## 6. Quality check
+## 6. Voice and audio
 
-Verify:
+- Generate clean Tamil voiceover separately
+- Match lip-independent subtitles to the spoken sentence
+- Use practical engine, valve, and road sounds only when relevant
+- Do not add background music or BGM
+- Leave no hum, hiss, or automated noise bed
 
-- Tamil pronunciation and timing.
-- Mechanical correctness.
-- 8-second scene duration.
-- Realistic 2D rendering.
-- No BGM noise or unnecessary effects.
-- No cartoon-like motion.
-- Clear link between motion, pressure, friction, heat, and stopping distance.
+## 7. Assembly
+
+Combine scenes in order. Verify timing, labeling, continuity, scale, and that every technical claim matches the narration.

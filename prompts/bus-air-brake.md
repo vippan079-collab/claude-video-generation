@@ -1,84 +1,119 @@
-# Bus Air Brake - 8-Second Scene Prompt
+# Bus Air Brake System - 8-Second Scene Prompts
 
-**Model:** Claude Sonnet 4.5
+## Scene 1 - Brake pedal and control valve
 
-**Purpose:** A realistic 4K 2D Tamil explainer of how a bus air brake works, using an Every Joule energy-tracing style.
+**Duration:** 8 seconds
 
-**Voice and language:**
+**Tamil voiceover:**
 
-- Narrate primarily in clear, natural Tamil.
-- Use English terms only when standard in technical speech: `air brake`, `brake chamber`, `brake drum`, `friction`, `pneumatic pressure`.
-- Explain each English term briefly in Tamil on first use.
-- Use short sentences and calm teaching emphasis.
+```text
+ஓட்டுநர் பிரேக் மிதியைக் கீழே தள்ளும்போது, பிரேக் கட்டுப்பாடு வால்விற்குக் காற்று அழுத்தக் சமிக்ஞை செல்கிறது.
+```
 
-**Visual standard:**
+**Visual prompt:**
 
-- Realistic 4K 2D cutaway illustration.
-- Accurate bus, wheel, brake drum, brake shoe, brake chamber, and air-line proportions.
-- Natural daylight, clear depth, clean labels, and subtle motion.
-- No cartoon exaggeration, no comic characters, no impossible movement.
-- No noisy BGM; use only clean narration and minimal authentic mechanical ambience if needed.
+```text
+Create a realistic 4K 3D low-poly cutaway of a bus driver's foot applying the brake pedal.
+Show the pedal link moving naturally into a brake-control valve.
+Use clear flow indicators and the Tamil label "பிரேக் கட்டுப்பாடு".
+Maintain stable proportions, practical low-poly geometry, neutral interior lighting,
+and one slow cinematic camera move toward the pedal assembly.
+No cartoon actions, exaggerated motion, or fantasy effects.
+Every Joule style: precise mechanism, compact composition, and clear cause-and-effect.
+Claude Sonnet 4.5 Tamil explainer style: calm, accurate, and easy to follow.
+8 seconds only. No background music, no BGM noise.
+```
 
-## Scene 1 - Moving bus (8 seconds)
+## Scene 2 - Compressed air from the reservoir
 
-**Narration:** "பஸ் நகரும்போது சக்கரங்களும் சுழல்கின்றன. அந்த இயக்கமே இயக்க ஆற்றல். இதை நிறுத்த சக்கரச் சுழற்சிக்கு எதிராக ஒரு நிச்சயமான உராய்வு விசை தேவை."
+**Duration:** 8 seconds
 
-**Visual:** A modern city bus at normal road speed. A restrained camera tracks beside the rear wheel. A thin arrow shows forward wheel motion.
+**Tamil voiceover:**
 
-**On-screen text:** `இயக்க ஆற்றல்`
+```text
+காற்றுத் தேக்கத்தில் சேமிக்கப்பட்ட சுருக்கப்பட்ட காற்று, காற்று வால்வின் வழியாக பிரேக் குழாய்க்குச் செல்கிறது.
+```
 
-**Action:** No brake actuation yet. Show realistic wheel rotation and normal suspension motion.
+**Visual prompt:**
 
-## Scene 2 - Brake pedal (8 seconds)
+```text
+Create a realistic 4K 3D low-poly cutaway view of a bus air reservoir.
+Show pressurized air moving through a reinforced pipe toward the relay valve.
+Use restrained blue arrows and the Tamil labels "காற்றுத் தேக்கம்" and "வால்வு".
+One 8-second camera movement follows the pipe path while preserving clear scale.
+No cartoon actions, distorted parts, or overanimated pressure effects.
+Every Joule style: an engineering-focused, evidence-driven explanation.
+Claude Sonnet 4.5 Tamil explainer style: clear and measured narration.
+No background music, no BGM noise.
+```
 
-**Narration:** "ஓட்டுநர் brake pedal-ஐ அழுத்தும்போது, compressed air brake system-க்கு ஒரு control signal அனுப்பப்படுகிறது."
+## Scene 3 - Brake chambers and diaphragm
 
-**Visual:** Clean interior view of the driver pressing the pedal with a visible instrument-panel cutaway.
+**Duration:** 8 seconds
 
-**On-screen text:** `Brake pedal → Control valve`
+**Tamil voiceover:**
 
-**Action:** Pedal moves naturally and smoothly. Pressure-flow icon begins at the valve.
+```text
+காற்று அழுத்தம் பிரேக் அறையின் டையாஃப்ராமை நகர்த்தி, புஷ்ராட்டை முன்னோக்கித் தள்ளுகிறது.
+```
 
-## Scene 3 - Pressure to brake chamber (8 seconds)
+**Visual prompt:**
 
-**Narration:** "Air-pressure control valve வழியாக compressed air brake chamber-க்குச் செல்கிறது."
+```text
+Create a realistic 4K 3D low-poly exploded cross-section of a bus brake chamber.
+Show the diaphragm flexing under pressure and moving the pushrod in a physically plausible direction.
+Add the Tamil labels "அழுத்த அறை", "டையாஃப்ராம்", and "புஷ்ராட்".
+Use natural metal and rubber materials, subdued lighting, and one close tracking shot.
+No cartoon actions or exaggerated deformation.
+Every Joule style: precise mechanism and direct cause-and-effect visualization.
+Claude Sonnet 4.5 Tamil explainer style: calm and technically accurate.
+8 seconds. No BGM, no BGM noise.
+```
 
-**Visual:** Side cutaway of the bus wheel area. Blue pressure-flow lines travel through an accurate air line into the brake chamber.
+## Scene 4 - Slack adjuster and brake shoes
 
-**On-screen text:** `compressed air → brake chamber`
+**Duration:** 8 seconds
 
-**Action:** Pressure line pulses once; diaphragm and pushrod move realistically.
+**Tamil voiceover:**
 
-## Scene 4 - Brake force (8 seconds)
+```text
+புஷ்ராட் ஸ்லாக் அட்ஜஸ்டரைத் திருப்பும்போது, பிரேக் கால்கள் டிரம் அல்லது டிஸ்க்கை உறுதியாகப் பிடிக்கின்றன.
+```
 
-**Narration:** "Brake chamber pushrod மேல் சாய்வாக இருக்கும் cam-shaft அல்லது slack adjuster-ஐ இயக்குகிறது. இதனால் brake shoe brake drum-ஐ அழுத்துகிறது."
+**Visual prompt:**
 
-**Visual:** Enlarged 2D cutaway of chamber, pushrod, slack adjuster, camshaft, shoe, and drum. Show parts as separate accurate components.
+```text
+Create a realistic 4K 3D low-poly cutaway of a bus wheel hub.
+Show the pushrod rotating the slack adjuster and applying the brake shoes against the drum.
+Use the Tamil labels "ஸ்லாக் அட்ஜஸ்டர்" and "பிரேக் கால்".
+The wheel remains physically stable while the brake mechanism moves under load.
+Use one slow orbit from the outer wheel edge toward the mechanism.
+No cartoon actions, spinning parts beyond realistic operation, or fantasy effects.
+Every Joule style: visually precise and mechanically credible.
+Claude Sonnet 4.5 Tamil explainer style: plain, accurate Tamil.
+Exactly 8 seconds. No background music or BGM noise.
+```
 
-**On-screen text:** `Pushrod → Shoe → Drum`
+## Scene 5 - Friction stops the bus
 
-**Action:** Pushrod, camshaft, and shoes move at realistic angles and speeds.
+**Duration:** 8 seconds
 
-## Scene 5 - Friction converts motion (8 seconds)
+**Tamil voiceover:**
 
-**Narration:** "Brake shoe மற்றும் brake drum இடையே friction ஏற்படுகிறது. சக்கரத்தின் இயக்க ஆற்றல் வெப்பமாக மாற்றப்படுகிறது."
+```text
+டைருக்கும் பிரேக்குக்கும் இடையிலான உராய்வு வேகத்தை குறைத்து, பஸ் பாதுகாப்பாக நிற்கிறது.
+```
 
-**Visual:** Close wheel cutaway with a restrained orange heat glow around the drum's contact zone. Preserve the drum's shape and avoid an explosive or exaggerated effect.
+**Visual prompt:**
 
-**On-screen text:** `இயக்க ஆற்றல் → friction → heat`
-
-**Action:** Wheel speed visibly decreases. Heat is shown through a subtle thermal-wave overlay.
-
-## Scene 6 - Energy summary (8 seconds)
-
-**Narration:** "அதனால் பஸ் மெதுவாகிறது. ஆனால் energy அழியவில்லை; அது brake part-களில் வெப்பமாக சமனாகிறது. ஒவ்வொரு joule-மும் ஒரு மாற்றம்: motion to heat."
-
-**Visual:** Split screen: left side shows forward motion fading to stop; right side shows the energy chain `Motion → Friction → Heat`.
-
-**On-screen text:** `Every Joule has a job`
-
-**Action:** Bus comes to a stable stop. No jump cuts, sparks, or cartoon acceleration.
-
-## Master negative prompt
-
-Cartoon style, chibi proportions, exaggerated facial acting, bouncing parts, impossible wheel motion, floating components, blueprints glowing like magic, explosions, sparks, fire, slapstick, noisy BGM, loud mechanical sound effects, overly dramatic camera movement, distorted buses, incorrect brake proportions.
+```text
+Create a realistic 4K 3D low-poly side view of a bus slowing at a road junction.
+Show brake application, subtle wheel deceleration, a small realistic tire deflection,
+and a controlled stop within 8 seconds.
+Use the Tamil label "உராய்வு".
+Keep traffic, road markings, and bus scale believable.
+No cartoon actions, skid exaggeration, jumping, or implausible stopping distance.
+Every Joule style: restrained, engineering-led, and result-focused.
+Claude Sonnet 4.5 Tamil explainer style: calm and clear.
+No background music, no BGM noise.
+```

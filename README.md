@@ -1,22 +1,27 @@
-# Claude Video Generation
+# claude-video-generation
 
-Reusable Claude Sonnet 4.5 prompt workflows for producing realistic, 4K 2D educational explainer videos.
+A prompt library for generating realistic 4K 3D low-poly explainer videos with Claude Sonnet 4.5 in Tamil.
 
-## Style
+## Direction
 
-- **Explainer style:** Clear Tamil-first narration with concise English technical terms.
-- **Visual style:** Realistic 4K 2D educational animation, natural lighting, accurate scale, and grounded motion.
-- **Every Joule style:** Explain energy transfer and dissipation clearly, from useful motion to heat, without wasting focus.
-- **Scene format:** 8-second scenes with one primary idea per scene.
-- **Audio:** Natural human-sounding narration, no noisy BGM, no distracting sound effects.
-- **Action constraints:** No cartoon actions, exaggerated physics, or implausible mechanisms.
+- **Narration style:** Claude Sonnet 4.5 Tamil explainer style
+- **Visual style:** Every Joule style
+- **Output:** Realistic 4K 3D low-poly scenes
+- **Scene length:** 8 seconds per scene
+- **Audio:** Clear Tamil voiceover; no background music and no BGM noise
+- **Motion:** Realistic, practical, and scientifically credible; no cartoon actions
 
-## Files
+## Structure
 
-- `workflow.md` - Production and prompt workflow.
-- `prompts/bus-air-brake.md` - Ready-to-use bus air-brake explainer prompt.
-- `prompts/template.md` - Reusable prompt template.
+- `workflow.md` - Production workflow from topic to final video
+- `prompts/template.md` - Reusable master prompt template
+- `prompts/bus-air-brake.md` - Example prompt for an air-brake system on a bus
+- `.gitignore` - Excludes local exports and generated assets
 
 ## Usage
 
-Use the prompt template for a new topic, then break the script into short 8-second scenes. Keep one visual claim, one explanation, and one on-screen term per scene.
+1. Copy `prompts/template.md`.
+2. Replace the topic, mechanics, shot plan, and Tamil narration.
+3. Generate one 8-second scene at a time.
+4. Keep voiceover timing, camera movement, and on-screen labels consistent across scenes.
+
